@@ -1,0 +1,6 @@
+nltk
+spacy
+rake-nltk
+scikit-learn
+networkx
+numpy
